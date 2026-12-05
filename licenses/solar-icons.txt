@@ -1,0 +1,17 @@
+Solar Icons by 480 Design
+
+Original collection:
+https://www.figma.com/community/file/1166831539721848736
+
+Maintained and extended by the Solar Icons project:
+https://github.com/saoudi-h/solar-icons
+
+Icons are licensed under Creative Commons Attribution 4.0 International:
+https://creativecommons.org/licenses/by/4.0/
+
+Bokella uses the Broken and Bold styles with app-specific colors and sizes,
+adjusted stroke weights, and progressive clipping during tab transitions.
+The original icon paths are unchanged.
+
+The flutter_solar_icons package code is MIT-licensed. Its notices are included
+in Flutter's collected package licenses.
